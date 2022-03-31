@@ -1,4 +1,10 @@
-# Testing various methods of moving wiki pages from redmine to github
+# Migration of LArSoft redmine wiki pages to github Jekyll pages
+
+## Process
+
+After a fair bit of trial and error, we settled on pulling the textile files from redmine.  
+We use pandoc along with scripting.  It is important to use the [latest pandoc](building-pandoc), which was built locally.  However, some cleanup is still needed after running pandoc.
+Also, we script the move of converted files to larsoft.github.io/wiki.
 
 ## Things we need
 
